@@ -1,0 +1,26 @@
+{
+  "STT_MODELS": [
+    { "id": "whisper-1", "name": "Whisper 1", "provider": "openai" },
+    { "id": "deepgram-nova-3", "name": "Nova 3", "provider": "deepgram" }
+  ],
+  "LLM_MODELS": [
+    { "id": "gpt-4o", "name": "GPT-4o", "provider": "openai" },
+    { "id": "gpt-3.5-turbo", "name": "GPT-3.5 Turbo", "provider": "openai" },
+    { "id": "claude-sonnet-4", "name": "Claude Sonnet 4", "provider": "anthropic" },
+    { "id": "gemini-2.5-flash", "name": "Gemini 2.5 Flash", "provider": "gemini" }
+  ],
+  "TTS_MODELS": [
+    { "id": "tts-1", "name": "TTS-1 (Fast)", "provider": "openai" },
+    { "id": "tts-1-hd", "name": "TTS-1-HD (High Quality)", "provider": "openai" }
+  ],
+  "TTS_VOICES": {
+    "openai": [
+      { "id": "alloy", "name": "Alloy (Neutral, versatile)" },
+      { "id": "echo", "name": "Echo (Warm, balanced)" },
+      { "id": "fable", "name": "Fable (Expressive, narrative)" },
+      { "id": "onyx", "name": "Onyx (Deep, authoritative)" },
+      { "id": "nova", "name": "Nova (Bright, energetic)" },
+      { "id": "shimmer", "name": "Shimmer (Clear, articulate)" }
+    ]
+  }
+}
